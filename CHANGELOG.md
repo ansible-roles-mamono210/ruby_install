@@ -1,6 +1,17 @@
 # Changelog
 
-## v1.1.0 — unreleased
+## v1.1.1
+
+- Put the fixed-tag installation example first and show how the role treats
+  vacant, healthy and mismatched prefixes. Link to detailed installation and
+  recovery guidance. [Installation reference](docs/installation-reference.md)
+- Document the collections present in the tested controller and the modules
+  called by the shipped role. Move CI configuration, coverage and historical
+  evidence into a [verification guide](docs/verification.md).
+- Record v1.1.0's publication and its CI results in the repository.
+  [v1.1.1 release notes](docs/releases/v1.1.1.md)
+
+## v1.1.0 — 2026-11-29 (JST)
 
 - Register the official Ruby 3.4.13 and 4.0.10 source archives for installation
   by version alone. The default Ruby is 3.4.12 and the installation record uses
@@ -8,8 +19,11 @@
 - Run twelve release builds in four independent Ruby-version chains. Within
   each chain the default, custom and Rust conditions run in order.
 - Add a compatibility check that installs the published v1.0.0 Role with its
-  default Ruby and two command links. The candidate must reuse the installation
-  and report `VERSION_MISMATCH:` on a 3.4.13 request with all four snapshots intact.
+  default Ruby and two command links. The v1.1.0 role reused the installation
+  and reported `VERSION_MISMATCH:` on a 3.4.13 request with all four snapshots intact.
+- Published at `fe2f06b401015d4f37cecadf9fcd6cf7439af605`. Candidate and main
+  CI each passed five jobs. Release CI passed all 18 jobs, including 12 fresh builds.
+  [Release verification](docs/releases/v1.1.0.md#release-verification) · [GitHub Release](https://github.com/ansible-roles-mamono210/ruby_install/releases/tag/v1.1.0)
 
 ## v1.0.0 — 2026-11-26 (JST)
 
